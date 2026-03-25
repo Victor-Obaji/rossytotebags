@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rossytotebags - Shopping Cart</title>
+  <meta name="description" content="Review your canvas tote bags before checkout. Secure, fast delivery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+<a href="index.html" class="brand">👜 Rossytotebags</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="cart-btn" aria-label="View cart">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page page-cart">
+    <section class="page-header">
+      <div class="container">
+        <h1>Your Cart</h1>
+        <p>Review your items and proceed to checkout when you're ready.</p>
+      </div>
+    </section>
+
+    <section class="cart">
+      <div class="container">
+        <div class="cart-table">
+          <div class="cart-row cart-header">
+            <div>Item</div>
+            <div>Price</div>
+            <div>Qty</div>
+            <div>Total</div>
+            <div>Action</div>
+          </div>
+          <!-- Dynamic cart items rendered by JS -->
+        </div>
+
+        <div class="cart-actions">
+          <a class="btn btn-outline" href="shop.html">← Continue Shopping</a>
+          <a class="btn btn-primary" href="checkout.html">Proceed to Checkout →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand">Rossytotebags</span>
+        <p>Premium sustainable canvas totes for everyday carry.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Shop</h4>
+          <a href="shop.html">All Totes</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="about.html">Our Story</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2024 Rossytotebags. Crafted with care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

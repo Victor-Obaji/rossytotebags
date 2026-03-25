@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rossytotebags - Contact & Support</title>
+  <meta name="description" content="Contact Rossytotebags customer support, wholesale inquiries, or send message. Fast responses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+<a href="index.html" class="brand">👜 Rossytotebags</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="cart-btn" aria-label="View cart">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page page-contact">
+    <section class="page-header" style="padding-bottom: 2rem;">
+      <div class="container">
+        <h1>Get In Touch</h1>
+        <p class="subtitle">We're here for order help, product questions, or partnerships. Response within 24hrs.</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card support-card">
+            <div class="contact-icon">📧</div>
+            <h2>Customer Support</h2>
+            <p class="contact-email">support@rossytotebags.com</p>
+            <p>Orders, returns, sizing<br><strong>Mon–Fri 9AM–6PM EST</strong></p>
+            <a href="mailto:support@rossytotebags.com" class="btn btn-outline">Email Us</a>
+          </div>
+
+          <div class="contact-card wholesale-card">
+            <div class="contact-icon">🤝</div>
+            <h2>Wholesale & Collabs</h2>
+            <p class="contact-email">wholesale@rossytotebags.com</p>
+            <p>Retailers, influencers, custom orders</p>
+            <a href="mailto:wholesale@rossytotebags.com" class="btn btn-outline">Connect</a>
+          </div>
+
+          <div class="contact-card form-card">
+            <div class="contact-icon">✏️</div>
+            <h2>Send Message</h2>
+            <form class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input id="name" type="text" required placeholder="Full name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input id="email" type="email" required placeholder="your@email.com">
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" required>
+                  <option value="">Choose topic</option>
+                  <option value="order">Order Issue</option>
+                  <option value="product">Product Question</option>
+                  <option value="wholesale">Wholesale Inquiry</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required placeholder="Tell us more..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-full">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-map">
+      <div class="container">
+        <div style="height: 400px; background: linear-gradient(135deg, var(--canvas-beige), #E8E3D8); border-radius: var(--radius-card); display: flex; align-items: center; justify-content: center; color: #9CA3AF; font-size: 1.1rem;">
+          📍 New York, NY • Shipping worldwide
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand">Rossytotebags</span>
+        <p>Premium canvas totes crafted for everyday adventures.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Shop</h4>
+          <a href="shop.html">Tote Collection</a>
+          <a href="cart.html">Your Cart</a>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <a href="contact.html">Contact</a>
+          <a href="#">Shipping Info</a>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2024 Rossytotebags. Made with canvas & care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+  <script>
+    // Contact form handler
+    document.querySelector('.contact-form')?.addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      const original = btn.textContent;
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Sent! 🎉';
+        setTimeout(() => {
+          btn.textContent = original;
+          btn.disabled = false;
+          e.target.reset();
+        }, 2000);
+      }, 1500);
+    });
+  </script>
+</body>
+</html>

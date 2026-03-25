@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rossytotebags • Checkout</title>
+  <meta name="description" content="Complete your purchase with secure checkout." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+ </head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Rossytotebags</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="cart-btn" aria-label="View cart">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page page-checkout">
+    <section class="page-header">
+      <div class="container">
+        <h1>Checkout</h1>
+        <p>Securely enter your shipping and payment details to complete your order.</p>
+      </div>
+    </section>
+
+    <section class="checkout">
+      <div class="container checkout-grid">
+        <div class="checkout-form">
+          <h2>Shipping Information</h2>
+          <form>
+            <div class="form-row">
+              <label for="full-name">Full Name</label>
+              <input id="full-name" type="text" placeholder="Your name" required />
+            </div>
+
+            <div class="form-row">
+              <label for="phone">Phone</label>
+              <input id="phone" type="tel" placeholder="e.g. +234 800 000 0000" required />
+            </div>
+
+            <div class="form-row">
+              <label for="address">Address</label>
+              <input id="address" type="text" placeholder="Street address, apartment, etc." required />
+            </div>
+
+            <div class="form-row form-row-grid">
+              <div>
+                <label for="city">City</label>
+                <input id="city" type="text" placeholder="City" required />
+              </div>
+              <div>
+                <label for="postal">Postal Code</label>
+                <input id="postal" type="text" placeholder="Postal code" required />
+              </div>
+            </div>
+
+            <h2>Payment</h2>
+            <p class="muted">Choose a payment method (placeholders).</p>
+            <div class="form-row payment-methods">
+              <label>
+                <input type="radio" name="payment-method" value="paystack" checked /> Paystack (placeholder)
+              </label>
+              <label>
+                <input type="radio" name="payment-method" value="stripe" /> Stripe (placeholder)
+              </label>
+              <label>
+                <input type="radio" name="payment-method" value="paypal" /> PayPal (placeholder)
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label for="card-number">Card Number</label>
+              <input id="card-number" type="text" placeholder="•••• •••• •••• ••••" />
+            </div>
+            <div class="form-row form-row-grid">
+              <div>
+                <label for="expiry">Expiry</label>
+                <input id="expiry" type="text" placeholder="MM / YY" />
+              </div>
+              <div>
+                <label for="cvc">CVC</label>
+                <input id="cvc" type="text" placeholder="CVC" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <a class="btn btn-outline" href="cart.html">Back to cart</a>
+              <button type="submit" class="btn btn-primary">Place order</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="checkout-summary">
+          <h2>Order summary</h2>
+          <div class="summary-item">
+            <div>Classic Canvas Tote</div>
+            <div>$48</div>
+          </div>
+          <div class="summary-item summary-total">
+            <div>Total</div>
+            <div>$48</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand">Rossytotebags</span>
+        <p>Simple, sustainable tote bags for your everyday carry.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Shop</h4>
+          <a href="shop.html">Shop</a>
+          <a href="cart.html">Your Cart</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2026 Rossytotebags. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
+
